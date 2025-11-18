@@ -20,7 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout do código
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Configurar Python ${{ env.PY_VERSION }}
         if: ${{ env.ACT_MODE != 'true' }}
@@ -82,7 +82,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Setup Python
         if: ${{ env.ACT_MODE != 'true' }}
@@ -141,7 +141,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Setup Python
         if: ${{ env.ACT_MODE != 'true' }}
@@ -208,7 +208,7 @@ jobs:
       PYTHONPATH: ${{ github.workspace }}
       COVERAGE_FILE: ./.coverage.${{ matrix.shard }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Setup Python
         if: ${{ env.ACT_MODE != 'true' }}
