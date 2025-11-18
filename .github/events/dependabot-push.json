@@ -1,0 +1,15 @@
+{
+  "ref": "refs/heads/dependabot/pip/app/requests-2.32.6",
+  "before": "0000000000000000000000000000000000000000",
+  "after": "abc123def456789012345678901234567890abcd",
+  "commits": [
+    {
+      "id": "abc123def456789012345678901234567890abcd",
+      "message": "deps: bump requests from 2.32.5 to 2.32.6 in /app",
+      "author": {
+        "name": "dependabot[bot]",
+        "email": "49699333+dependabot[bot]@users.noreply.github.com"
+      }
+    }
+  ]
+}

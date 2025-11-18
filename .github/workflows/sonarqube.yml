@@ -1,0 +1,22 @@
+name: SonarQube Analysis
+
+on:
+  push:
+    branches:
+      - '**' 
+
+jobs:
+  sonar:
+    runs-on: ubuntu-latest
+    container:
+      image: sonarsource/sonar-scanner-cli:latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      - name: Run SonarScanner
+        run: |
+          sonar-scanner -Dsonar.host.url=http://host.docker.internal:9080 \
+            -Dsonar.projectKey=etl \
+            -Dsonar.sources=./app/src,./app/test \
+            -Dsonar.login=${{ secrets.SONAR_TOKEN }}

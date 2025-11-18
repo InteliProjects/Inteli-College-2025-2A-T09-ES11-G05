@@ -1,0 +1,28 @@
+{
+  "action": "opened",
+  "number": 124,
+  "pull_request": {
+    "id": 123456790,
+    "number": 124,
+    "state": "open",
+    "title": "ci: bump actions/checkout from 4 to 5",
+    "body": "Bumps actions/checkout from 4 to 5.",
+    "user": {
+      "login": "dependabot[bot]",
+      "id": 49699333,
+      "type": "Bot"
+    },
+    "head": {
+      "ref": "dependabot/github_actions/actions/checkout-5",
+      "sha": "def456abc123"
+    },
+    "base": {
+      "ref": "main",
+      "sha": "abc123def456"
+    },
+    "labels": [
+      {"name": "dependencies"},
+      {"name": "github-actions"}
+    ]
+  }
+}
