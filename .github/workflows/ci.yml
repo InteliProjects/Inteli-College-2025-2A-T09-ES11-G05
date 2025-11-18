@@ -24,7 +24,7 @@ jobs:
 
       - name: Configurar Python ${{ env.PY_VERSION }}
         if: ${{ env.ACT_MODE != 'true' }}
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: ${{ env.PY_VERSION }}
 
@@ -86,7 +86,7 @@ jobs:
 
       - name: Setup Python
         if: ${{ env.ACT_MODE != 'true' }}
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: ${{ env.PY_VERSION }}
 
@@ -145,7 +145,7 @@ jobs:
 
       - name: Setup Python
         if: ${{ env.ACT_MODE != 'true' }}
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: ${{ env.PY_VERSION }}
 
@@ -212,7 +212,7 @@ jobs:
 
       - name: Setup Python
         if: ${{ env.ACT_MODE != 'true' }}
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: ${{ env.PY_VERSION }}
 
